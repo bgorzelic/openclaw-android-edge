@@ -7,3 +7,8 @@ node_modules/
 *.sqlite
 *.jsonl
 .tmp-claude/
+.env.local
+.claude/settings.local.json
+.cursor/
+.idea/
+.aider*
