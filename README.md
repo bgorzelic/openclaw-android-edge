@@ -71,8 +71,9 @@ A phone is already designed to be always-on. It has its own power supply, can su
 | Claude Code on device | Working | v2.1.71 via claude-dev wrapper |
 | Auto-start on boot | Stable | Termux:Boot + self-healing script |
 | Watchdog auto-restart | Stable | Cron every 2 min, HTTP health check |
+| Telegram channel | Stable | Live bot, tool calling via gateway |
+| Mac Studio local models | Stable | `studio/*` provider over Tailscale → LiteLLM; free heartbeats + subagents on `qwen3:30b` |
 | WhatsApp channel | Planned | Issue #3 |
-| Telegram channel | Planned | Issue #3 |
 | Local llama.cpp inference | Exploring | Edge AI on Tensor G4 |
 
 ---
