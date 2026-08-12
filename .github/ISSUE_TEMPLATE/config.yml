@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and setup help
+    url: https://github.com/bgorzelic/openclaw-android-edge/discussions
+    about: Ask for installation help or discuss an unsupported device.
+  - name: Report a vulnerability privately
+    url: https://github.com/bgorzelic/openclaw-android-edge/security/advisories/new
+    about: Do not post credentials, network details, or security issues publicly.
